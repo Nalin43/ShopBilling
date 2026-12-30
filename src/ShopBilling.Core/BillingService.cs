@@ -27,7 +27,7 @@ public class BillingService
 
     public decimal GetTotal(decimal subtotal, decimal discount)
     {
-        decimal gst = subtotal * 0.18m;
+        decimal gst = (subtotal - discount) * 0.18m;
         return subtotal - discount + gst;
     }
 }
